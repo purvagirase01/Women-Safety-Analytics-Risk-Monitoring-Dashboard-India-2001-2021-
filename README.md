@@ -93,15 +93,15 @@ These are reported case figures, not population-adjusted crime rates or definiti
 
 Executive Overview
 
-"Executive Overview" (Screenshots/executive_overview.png)
+"Executive Overview" (./Screenshots/executive_overview.png)
 
 Risk Analysis
 
-"Risk Analysis" (Screenshots/risk_analysis.png)
+"Risk Analysis" (./Screenshots/risk_analysis.png)
 
 Forecasting
 
-"Forecasting" (Screenshots/forecasting.png)
+"Forecasting" (./Screenshots/forecasting.png)
 
 9. Achievements & Recognition
 

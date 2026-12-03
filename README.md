@@ -93,7 +93,7 @@ These are reported case figures, not population-adjusted crime rates or definiti
 
 Executive Overview
 
-"Executive Overview" (Screenshots/executive_overview.png)
+"Executive Overview" (./Screenshots/executive_overview.png)
 
 Risk Analysis
 

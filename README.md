@@ -101,7 +101,7 @@ Risk Analysis
 
 Forecasting
 
-"Forecasting" (./Screenshots/forecasting.png)
+"Forecasting" (./Screenshots/forcasting.png)
 
 9. Achievements & Recognition
 

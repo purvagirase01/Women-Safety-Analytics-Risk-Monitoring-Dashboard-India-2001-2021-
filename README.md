@@ -89,19 +89,16 @@ Forecasts are exploratory projections based on historical patterns and are not g
 
 These are reported case figures, not population-adjusted crime rates or definitive measures of state safety.
 
-8. Dashboard Screenshots
+## 8. Dashboard Screenshots
 
-Executive Overview
+### Executive Overview
+![Executive Overview](./Screenshots/executive_overview.png)
 
-"Executive Overview" (./Screenshots/executive_overview.png)
+### Risk Analysis
+![Risk Analysis](./Screenshots/risk_analysis.png)
 
-Risk Analysis
-
-"Risk Analysis" (./Screenshots/risk_analysis.png)
-
-Forecasting
-
-"Forecasting" (./Screenshots/forcasting.png)
+### Forecasting
+![Forecasting](./Screenshots/forcasting.png)
 
 9. Achievements & Recognition
 
